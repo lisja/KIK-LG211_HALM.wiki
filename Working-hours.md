@@ -1,5 +1,5 @@
 
-| First Header  | Second Header | Third Header | Fourth Header |
+| Date  | Hours | Name | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
