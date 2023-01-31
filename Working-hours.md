@@ -7,8 +7,8 @@
 | 30.01  | 0.5  | Liisa  | Fixed the errors mentioned above and got the program to run: went through it and found out what still needs to be done/fixed|
 | 30.01  | 1.5  | Alex  | Cleaned up output, got "anarchism" showing up correctly, cleaned up the code  |
 | 30.01  | 2.25  | Liisa  | Deleted all unnecessary code, fixed some issues regarding the query and special characters, reorganized the WEEK_2 folder  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 24.01 | 1  | Mikhail  | import data from wiki articles (task 5)  |
+| 25.01 | 2  | Mikhail | edit output to print the content of the articles (names)  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
