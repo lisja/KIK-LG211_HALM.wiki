@@ -9,7 +9,7 @@
 | 30.01  | 2.25  | Liisa  | Deleted all unnecessary code, fixed some issues regarding the query and special characters, reorganized the WEEK_2 folder  |
 | 24.01 | 1  | Mikhail  | import data from wiki articles (task 5)  |
 | 25.01 | 2  | Mikhail | edit output to print the content of the articles (names)  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 31.01  | 3.5  | Mikhail | input in quotes "" searches only for bigrams  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
