@@ -10,6 +10,19 @@
 | 24.01 | 1  | Mikhail  | import data from wiki articles (task 5)  |
 | 25.01 | 2  | Mikhail | edit output to print the content of the articles (names)  |
 | 31.01  | 3.5  | Mikhail | input in quotes "" searches only for bigrams  |
+| 31.01.  | 1.5  | Liisa  | Continued with the stemming program I started in class |
+| 01.02.  | 4  | Liisa  | Continued and finished the stemming program |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
