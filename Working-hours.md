@@ -13,7 +13,7 @@
 | 31.01.  | 1.5  | Liisa  | Continued with the stemming program I started in class |
 | 01.02.  | 4  | Liisa  | Continued and finished the stemming program |
 | 01.02.  | 2  | Alex  | Output function, a bit clearer output overall |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 04.02  | 2  | Harri | Reorganize code into 4 sections, put in order of appearance and numerate functions, comment each function what it does |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
