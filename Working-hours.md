@@ -14,12 +14,7 @@
 | 01.02.  | 4  | Liisa  | Continued and finished the stemming program |
 | 01.02.  | 2  | Alex  | Output function, a bit clearer output overall |
 | 04.02  | 2  | Harri | Reorganize code into 4 sections, put in order of appearance and numerate functions, comment each function what it does |
-| 05.02  | 4  | Harri  | + built stemmer functionality using code of Lisa as a basis
-+ 3d function stemming(file_path) added – create to dictionaries: token_to_stem_dict, stem_to_tokens_dict 
-+ 3e function find_related_tokens_from_stem(token) – 
-+ added 5 lines of code to interface(bool_or_tfv) function to implement stemmer
-+ added 8 lines of code to search_bool() function to implement stemmer – now the search is not on STRING of input_query but on a LIST of additional_tokens
-+ added time.sleep(1) in some places of code to better see the sequence of output |
+| 05.02  | 4  | Harri  | built stemmer functionality using code of Lisa as a basis. 3d function stemming(file_path) added – create to dictionaries: token_to_stem_dict, stem_to_tokens_dict. 3e function find_related_tokens_from_stem(token). added 5 lines of code to interface(bool_or_tfv) function to implement stemmer. added 8 lines of code to search_bool() function to implement stemmer – now the search is not on STRING of input_query but on a LIST of additional_tokens. added time.sleep(1) in some places of code to better see the sequence of output |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
