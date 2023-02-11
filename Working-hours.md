@@ -18,7 +18,7 @@
 | 05.02.  | 2  | Alex  | Tried to fix AND, OR and NOT to no avail  |
 | 06.02. | 3 | Liisa  | Created a new program with 3 different searches to try to avoid the problem with AND/OR/NOT with stemmed text. Fixed the problem with stemming if the query is not found in the text |
 | 11.02.  | 5  | Liisa  | Tried to get the search engine to work in the web page, no success  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 11.02  | 3 hours | Harri  | Run Flask example. Experiment with pasting small pieces of search_engine code to run via Flask – created a new URL (/engine), but it runs with errors  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
