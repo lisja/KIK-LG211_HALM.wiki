@@ -17,7 +17,7 @@
 | 05.02  | 4  | Harri  | built stemmer functionality using code of Lisa as a basis. 3d function stemming(file_path) added – create to dictionaries: token_to_stem_dict, stem_to_tokens_dict. 3e function find_related_tokens_from_stem(token). added 5 lines of code to interface(bool_or_tfv) function to implement stemmer. added 8 lines of code to search_bool() function to implement stemmer – now the search is not on STRING of input_query but on a LIST of additional_tokens. added time.sleep(1) in some places of code to better see the sequence of output |
 | 05.02.  | 2  | Alex  | Tried to fix AND, OR and NOT to no avail  |
 | 06.02. | 3 | Liisa  | Created a new program with 3 different searches to try to avoid the problem with AND/OR/NOT with stemmed text. Fixed the problem with stemming if the query is not found in the text |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 11.02.  | 5  | Liisa  | Tried to get the search engine to work in the web page, no success  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
