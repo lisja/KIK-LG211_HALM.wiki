@@ -22,7 +22,7 @@
 | 08.02  | 3  | Mikhail  | made another .py adapted for html, html template, was able to run as a web page, but any functionality does not work at the moment  |
 | 12.02.  | 2  | Liisa  | Modified the look of the web page a bit, tried to get the search engine to work on the web page, no success  |
 | 13.02.  | 1.5  | Alex  | Tried to get the web page to work, and tried to make a redirection in python. Success rate: 0 %  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 13.02  | 3  | Mikhail  | Tried to get it work. No success  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
