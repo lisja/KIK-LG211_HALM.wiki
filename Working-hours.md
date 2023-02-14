@@ -24,7 +24,7 @@
 | 13.02.  | 1.5  | Alex  | Tried to get the web page to work, and tried to make a redirection in python. Success rate: 0 %  |
 | 13.02  | 3  | Mikhail  | Tried to get it work. No success  |
 | 13.02.  | 2  | Liisa  | See above  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 14.02.  | 3  | Mikhail  | Choosing new data set for the project, data mining, finally creating new data set for Naruto series search engine |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
