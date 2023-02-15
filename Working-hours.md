@@ -28,7 +28,7 @@
 | 14.02.  | 1  | Liisa  | Edited the output in the UI  |
 | 15.02.  | 1  | Liisa  | Created issues to GitHub of stuff needed to be done |
 | 15.02.  | 3  | Alex  | Solved issue 21 part 1: all three search engines now work on the webpage |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 15.02  | 2  | Mikhail  | Added new project data to the version with web interface, changed the output of boolean to printing matching lines (semi-success, still requires some work)  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
