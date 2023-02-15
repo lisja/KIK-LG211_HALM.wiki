@@ -27,7 +27,7 @@
 | 14.02.  | 3  | Mikhail  | Choosing new data set for the project, data mining, finally creating new data set for Naruto series search engine |
 | 14.02.  | 1  | Liisa  | Edited the output in the UI  |
 | 15.02.  | 1  | Liisa  | Created issues to GitHub of stuff needed to be done |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 15.02.  | 3  | Alex  | Solved issue 21 part 1: all three search engines now work on the webpage |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
