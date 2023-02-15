@@ -25,8 +25,8 @@
 | 13.02  | 3  | Mikhail  | Tried to get it work. No success  |
 | 13.02.  | 2  | Liisa  | See above  |
 | 14.02.  | 3  | Mikhail  | Choosing new data set for the project, data mining, finally creating new data set for Naruto series search engine |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 14.02.  | 1  | Liisa  | Edited the output in the UI  |
+| 15.02.  | 1  | Liisa  | Created issues to GitHub of stuff needed to be done |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
