@@ -31,8 +31,8 @@
 | 15.02  | 2  | Mikhail  | Added new project data to the version with web interface, changed the output of boolean to printing matching lines (semi-success, still requires some work)  |
 | 17.02.  | 3  | Liisa  | Continued with the week 4 missing things: added an error message if query not found, wrote super basic instructions how to use the search engine, started experimenting with making the "read more" button  |
 | 19.02. | 2 | Mikhail  | project html design  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 19.02  | 1  | Harri  | Mind-mapping possible visualizations  |
+| 20.02  | 2  | Harri  | creating wordcloud visualization. basis for "appearing heroes on timeline" visualization  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
