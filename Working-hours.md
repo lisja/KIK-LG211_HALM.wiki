@@ -28,13 +28,13 @@
 | 14.02.  | 1  | Liisa  | Edited the output in the UI  |
 | 15.02.  | 1  | Liisa  | Created issues to GitHub of stuff needed to be done |
 | 15.02.  | 3  | Alex  | Solved issue 21 part 1: all three search engines now work on the webpage |
-| 15.02  | 2  | Mikhail  | Added new project data to the version with web interface, changed the output of boolean to printing matching lines (semi-success, still requires some work)  |
+| 15.02.  | 2  | Mikhail  | Added new project data to the version with web interface, changed the output of boolean to printing matching lines (semi-success, still requires some work)  |
 | 17.02.  | 3  | Liisa  | Continued with the week 4 missing things: added an error message if query not found, wrote super basic instructions how to use the search engine, started experimenting with making the "read more" button  |
-| 19.02. | 2 | Mikhail  | project html design  |
-| 19.02  | 1  | Harri  | Mind-mapping possible visualizations  |
-| 20.02  | 2  | Harri  | creating wordcloud visualization. basis for "appearing heroes on timeline" visualization  |
-| 21.02  |2  | Mikhail  | making png work, adding space for the visualisations  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 19.02.  | 2  | Mikhail  | project html design  |
+| 19.02.  | 1  | Harri  | Mind-mapping possible visualizations  |
+| 20.02.  | 2  | Harri  | creating wordcloud visualization. basis for "appearing heroes on timeline" visualization  |
+| 21.02.  | 2  | Mikhail  | making png work, adding space for the visualisations  |
+| 22.02.  | 7  | Alex  | final project all search engines work and outputs look clearer  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
