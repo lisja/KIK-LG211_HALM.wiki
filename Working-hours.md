@@ -34,7 +34,7 @@
 | 19.02.  | 1  | Harri  | Mind-mapping possible visualizations  |
 | 20.02.  | 2  | Harri  | creating wordcloud visualization. basis for "appearing heroes on timeline" visualization  |
 | 21.02.  | 2  | Mikhail  | making png work, adding space for the visualisations  |
-| 22.02.  | 7  | Alex  | final project all search engines work and outputs look clearer  |
+| 22.02.  | 7  | Alex  | fixed final project's search engines so they don't cause an error and outputs look clearer now |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
