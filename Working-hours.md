@@ -33,7 +33,7 @@
 | 19.02. | 2 | Mikhail  | project html design  |
 | 19.02  | 1  | Harri  | Mind-mapping possible visualizations  |
 | 20.02  | 2  | Harri  | creating wordcloud visualization. basis for "appearing heroes on timeline" visualization  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 21.02  |2  | Mikhail  | making png work, adding space for the visualisations  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
