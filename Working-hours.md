@@ -34,7 +34,9 @@
 | 19.02.  | 1  | Harri  | Mind-mapping possible visualizations  |
 | 20.02.  | 2  | Harri  | creating wordcloud visualization. basis for "appearing heroes on timeline" visualization  |
 | 21.02.  | 2  | Mikhail  | making png work, adding space for the visualisations  |
+| 21.02.  | 2  | Liisa  | Tried to fix the problem with the program returning hits that include the searched word (cat -> communiCATion)  |
 | 22.02.  | 7  | Alex  | fixed final project's search engines so they don't cause an error and outputs look clearer now |
+| 24.02.  | 2  | Liisa  | Tried to fix the problem with the program returning hits that include the searched word (cat -> communiCATion)  |
 | 25.02  | 4  | Harri  | Visualizations: Polishing 2 wordclouds, creating different versions of heroes_on_timeline, creating Horizontal barplot for mentions of Heroes & appearances in series.  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
