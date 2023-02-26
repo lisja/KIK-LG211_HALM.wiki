@@ -35,7 +35,7 @@
 | 20.02.  | 2  | Harri  | creating wordcloud visualization. basis for "appearing heroes on timeline" visualization  |
 | 21.02.  | 2  | Mikhail  | making png work, adding space for the visualisations  |
 | 22.02.  | 7  | Alex  | fixed final project's search engines so they don't cause an error and outputs look clearer now |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 25.02  | 4  | Harri  | Visualizations: Polishing 2 wordclouds, creating different versions of heroes_on_timeline, creating Horizontal barplot for mentions of Heroes & appearances in series.  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
