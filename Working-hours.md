@@ -39,7 +39,7 @@
 | 24.02.  | 2  | Liisa  | Tried to fix the problem with the program returning hits that include the searched word (cat -> communiCATion)  |
 | 25.02  | 4  | Harri  | Visualizations: Polishing 2 wordclouds, creating different versions of heroes_on_timeline, creating Horizontal barplot for mentions of Heroes & appearances in series.  |
 | 26.02.  | 1  | Liisa | Still testing different things to fix the problem with finding the hits that contain the query  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 27.02.  | 3  | Liisa  | Possibly found where the problem mentioned above is, tried to fix it  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
