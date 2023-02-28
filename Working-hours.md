@@ -41,7 +41,7 @@
 | 26.02.  | 1  | Liisa | Still testing different things to fix the problem with finding the hits that contain the query  |
 | 27.02.  | 3  | Liisa  | Possibly found where the problem mentioned above is, tried to fix it  |
 | 27.02.  | 1  | Alex  | Tried to get AND/OR/NOT working. No success.  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 26.02.  | 1  | Mikhail | Workin on html, testing  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
