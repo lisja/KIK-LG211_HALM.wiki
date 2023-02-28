@@ -42,7 +42,7 @@
 | 27.02.  | 3  | Liisa  | Possibly found where the problem mentioned above is, tried to fix it  |
 | 27.02.  | 1  | Alex  | Tried to get AND/OR/NOT working. No success.  |
 | 26.02.  | 1  | Mikhail | Workin on html, testing  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 28.02.  | 1  | Alex  | Debugging AND, OR, NOT. AND works but OR and NOT don't  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
