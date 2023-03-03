@@ -44,7 +44,7 @@
 | 26.02.  | 1  | Mikhail | Workin on html, testing  |
 | 28.02.  | 1  | Alex  | Debugging AND, OR, NOT. AND works but OR and NOT don't  |
 | 28.02. | 3  | Liisa  | Edited the stems search with the right tokenization,  tried to do the same to the TF-IDF but it's not yet working |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 01.03.  | 2  | Liisa | Tried to get the TF-IDF and stems give the episodes in order but no success yet  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
