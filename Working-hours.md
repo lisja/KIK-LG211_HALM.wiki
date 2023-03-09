@@ -47,7 +47,7 @@
 | 01.03.  | 2  | Liisa | Tried to get the TF-IDF and stems give the episodes in order but no success yet  |
 | 06.03.  | 7  | Alex  | Debugging AND, OR, NOT. AND works but OR and NOT don't  |
 | 07.03.  | 2  | Alex  | Debugging AND, OR, NOT. OR and NOT still not working. |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 09.03.  | 4  | Liisa | Added the working stems to the v2.py file, tried to get the TF_IDF working properly (now it gives the wrong amount of hits)  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
