@@ -51,6 +51,6 @@
 | 09.03.  | 4  | Liisa | Added the working stems to the v2.py file, tried to get the TF_IDF working properly (now it gives the wrong amount of hits)  |
 | 09.03.  | 2  | Alex  | Debugging AND, OR, NOT. OR and NOT still not working. |
 | 10.03.  | 10  | Alex  | Debugging AND, OR, NOT. Changed direction in work. Success. You can chain ANDs with each other, ORs with each other and use OR NOT once for correct results. Ditched more complex versions for this compromise. |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 11.03.  | 1  | Alex  | Integrated AND OR NOT to the main program and also did a little clean up |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
