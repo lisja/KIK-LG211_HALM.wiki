@@ -54,7 +54,7 @@
 | 11.03.  | 1  | Alex  | Integrated AND OR NOT to the main program and also did a little clean up |
 | 05.-07.03  | 8  | Harri  | create plots.html. position visualizations, add descriptions. add navigation to and from plots.html  |
 | 10.03. | 3  | Liisa | Fixed the problem with TF-IDF and started with writing instructions how to use the program  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 12.03.  | 3  | Liisa  | Fixed some remaining problems and edited the instructions  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
