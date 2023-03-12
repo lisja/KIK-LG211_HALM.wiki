@@ -48,9 +48,15 @@
 | 06.03.  | 7  | Alex  | Debugging AND, OR, NOT. AND works but OR and NOT don't  |
 | 07.03.  | 2  | Alex  | Debugging AND, OR, NOT. OR and NOT still not working. |
 | 08.03.  | 8  | Alex  | Debugging AND, OR, NOT. OR and NOT still not working. |
-| 09.03.  | 4  | Liisa | Added the working stems to the v2.py file, tried to get the TF_IDF working properly (now it gives the wrong amount of hits)  |
+| 09.03.  | 4  | Liisa | Added the working stems to the v2.py file, tried to get the TF-IDF working properly (now it gives the wrong amount of hits)  |
 | 09.03.  | 2  | Alex  | Debugging AND, OR, NOT. OR and NOT still not working. |
 | 10.03.  | 10  | Alex  | Debugging AND, OR, NOT. Changed direction in work. Success. You can chain ANDs with each other, ORs with each other and use OR NOT once for correct results. Ditched more complex versions for this compromise. |
 | 11.03.  | 1  | Alex  | Integrated AND OR NOT to the main program and also did a little clean up |
 | 05.-07.03  | 8  | Harri  | create plots.html. position visualizations, add descriptions. add navigation to and from plots.html  |
+| 10.03. | 3  | Liisa | Fixed the problem with TF-IDF and started with writing instructions how to use the program  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
